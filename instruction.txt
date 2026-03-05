@@ -1,1 +1,5 @@
 Objective: 
+1. Deploy your website on a docker using your own project on the github repository 
+2. convert your your resume website from http to https to make it secured 
+
+

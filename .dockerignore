@@ -1,0 +1,7 @@
+.git
+.gitignore
+*.md
+instruction.txt
+my_resume.txt
+.dockerignore
+docker-compose.yml

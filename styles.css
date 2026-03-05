@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.5;
+  color: #222;
+  background: #f8f6f3;
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+.resume {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 2.5rem 3rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+}
+
+header {
+  border-bottom: 2px solid #2c5282;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  color: #1a365d;
+}
+
+.contact {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.contact a {
+  color: #2c5282;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+section {
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+  color: #1a365d;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  color: #2d3748;
+}
+
+.dates {
+  margin: 0 0 0.5rem;
+  font-size: 0.9rem;
+  color: #718096;
+}
+
+article {
+  margin-bottom: 1.25rem;
+}
+
+article:last-child {
+  margin-bottom: 0;
+}
+
+ul {
+  margin: 0 0 0 1.25rem;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+.certs, .skills {
+  list-style: none;
+  margin-left: 0;
+}
+
+.skills li {
+  display: inline-block;
+  margin-right: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding: 0.25rem 0.6rem;
+  background: #edf2f7;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .resume {
+    padding: 1.5rem 1.25rem;
+  }
+
+  body {
+    padding: 1rem 0.5rem;
+  }
+}

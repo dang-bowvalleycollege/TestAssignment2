@@ -1,0 +1,7 @@
+services:
+  resume-web:
+    build: .
+    ports:
+      - "80:80"    # HTTP
+      - "443:443"  # HTTPS
+    container_name: resume-website
